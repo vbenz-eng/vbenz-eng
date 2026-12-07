@@ -1,6 +1,6 @@
-# Hi, I'm **vbenz-eng** <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
+# Hi, I'm **Bena** <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28">
 
-**Python Developer | Backend Enthusiast | Building Practical Software**
+**Developer | Backend Enthusiast | Building Practical Software**
 
 I enjoy turning real-world problems into clean, reliable applications. My current work includes developing inventory and sales-management systems with Python.
 
